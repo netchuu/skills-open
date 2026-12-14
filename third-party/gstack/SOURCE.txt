@@ -1,0 +1,4 @@
+Source: https://github.com/garrytan/gstack
+Commit: 746976e1d44a2f2c7ed774b7753bb05a03fc55d0 (version 1.109.2.0)
+License: MIT (third-party parts: see NOTICE.md and licenses/)
+Changes: none, this SOURCE.txt added

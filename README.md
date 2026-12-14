@@ -7,7 +7,8 @@ Skills for [Claude Code](https://claude.com/claude-code). A skill is a folder wi
 ```sh
 git clone https://github.com/netchuu/skills-open.git
 cd skills-open
-./install.sh                  # everything
+./install.sh                  # everything except gstack
+./install.sh gstack           # gstack, see below
 ./install.sh st cdreview      # or only some
 ```
 
@@ -81,13 +82,20 @@ Copied from their authors' repositories. Each folder has the original `LICENSE` 
 | [ux-writing](third-party/ux-writing) | [content-designer/ux-writing-skill](https://github.com/content-designer/ux-writing-skill) | MIT |
 | 27 Unreal Engine skills (`ue-*`) | [quodsoler/unreal-engine-skills](https://github.com/quodsoler/unreal-engine-skills) | MIT |
 
+### gstack
+
+[third-party/gstack](third-party/gstack) is a full, unchanged copy of [garrytan/gstack](https://github.com/garrytan/gstack) (MIT): about 65 skills for planning, review, QA, shipping, design and iOS, such as `/review`, `/qa`, `/office-hours` and `/gstack-ship`. They share gstack's own tools, so they don't work as single folders.
+
+`./install.sh gstack` copies it to `~/.claude/skills/gstack` and runs its setup with every skill turned on. It needs [Bun](https://bun.sh), downloads about 1 GB of dependencies plus a browser, and adds hooks to `~/.claude/settings.json`. For fewer skills, run `~/.claude/skills/gstack/setup --pack core` afterwards.
+
+This copy doesn't update itself. Run `/gstack-upgrade` after installing, or clone gstack from its author, to get the newest version.
+
 ## Install these from their own source
 
 These come with tools, updates or no clear license to copy, so get them from the author:
 
 | What | Install |
 |---|---|
-| [gstack](https://github.com/garrytan/gstack): planning, review, QA, shipping, design and iOS skills | `git clone --single-branch --depth 1 https://github.com/garrytan/gstack.git ~/.claude/skills/gstack && cd ~/.claude/skills/gstack && ./setup` (add `--pack full` for all of them) |
 | [Firecrawl](https://github.com/firecrawl/cli): web search, scraping and research skills | `npx -y firecrawl-cli@latest init -y --browser` |
 | [REA](https://github.com/morluto/rea): reverse-engineering skill and MCP server | `npx rea-agents setup` |
 | [Nia](https://github.com/nozomio-labs/nia-cli): code and docs search CLI with a skill | see its repository |
