@@ -86,7 +86,7 @@ Copied from their authors' repositories. Each folder has the original `LICENSE` 
 
 [third-party/gstack](third-party/gstack) is a full, unchanged copy of [garrytan/gstack](https://github.com/garrytan/gstack) (MIT): about 65 skills for planning, review, QA, shipping, design and iOS, such as `/review`, `/qa`, `/office-hours` and `/gstack-ship`. They share gstack's own tools, so they don't work as single folders.
 
-`./install.sh gstack` copies it to `~/.claude/skills/gstack` and runs its setup with every skill turned on. It needs [Bun](https://bun.sh), downloads about 1 GB of dependencies plus a browser, and adds hooks to `~/.claude/settings.json`. For fewer skills, run `~/.claude/skills/gstack/setup --pack core` afterwards.
+`./install.sh gstack` copies it to `~/.claude/skills/gstack` and runs its setup with every skill turned on. It needs [Bun](https://bun.sh), takes about 1.5 GB of disk plus a browser, and adds hooks to `~/.claude/settings.json`. For fewer skills, run `~/.claude/skills/gstack/setup --pack core` afterwards.
 
 This copy doesn't update itself. Run `/gstack-upgrade` after installing, or clone gstack from its author, to get the newest version.
 
