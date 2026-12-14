@@ -1,0 +1,4 @@
+Source: https://github.com/content-designer/ux-writing-skill
+Commit: 98cacde4ba2dd10ed28df43a8d53eef1e321c539
+License: MIT
+Changes: demo videos, zip and site files left out

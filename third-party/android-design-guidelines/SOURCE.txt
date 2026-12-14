@@ -1,0 +1,4 @@
+Source: https://github.com/ehmo/platform-design-skills
+Commit: 38dad6e1e3c7f0c430a87903b3237f52922e0f4c
+License: MIT
+Changes: none

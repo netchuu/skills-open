@@ -1,0 +1,4 @@
+Source: https://github.com/quodsoler/unreal-engine-skills
+Commit: f3742d7b688690810df369802b90430324e380b9
+License: MIT
+Changes: none

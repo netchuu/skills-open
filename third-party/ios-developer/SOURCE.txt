@@ -1,0 +1,4 @@
+Source: https://github.com/sickn33/agentic-awesome-skills (skills/ios-developer)
+Commit: 7104b62a71894b8bb52876c2e7add687eb7a97c4
+License: code MIT, text CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/)
+Changes: none

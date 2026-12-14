@@ -1,0 +1,4 @@
+Source: https://github.com/anthropics/knowledge-work-plugins
+Commit: ac1fedc80c3113d3e2dee55b7c5a17ff887d0c25
+License: Apache-2.0
+Changes: none

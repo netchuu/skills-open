@@ -1,0 +1,4 @@
+Source: https://github.com/safaiyeh/app-store-review-skill
+Commit: 7197cff003728b660542b37d6b6d0167fe2ec1ed
+License: MIT
+Changes: none

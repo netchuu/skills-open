@@ -1,0 +1,3 @@
+Source: https://github.com/heydamir/unslop (Damir Sokolovsky), adapted for SwiftUI by ardhitama
+License: CC-BY-4.0
+Changes: SwiftUI adaptation; scripts/sim.sh takes the Simulator from --device, $SIM_UDID or the booted one
